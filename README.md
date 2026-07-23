@@ -47,6 +47,14 @@ The objective is to identify customer segments that contribute the most value an
 
 Interactive customer segmentation dashboard developed in Tableau to visualize customer groups, purchasing behavior, and revenue contribution.
 
+<p align="center">
+  <img src="data visualization/Customer_Dashboard.png" alt="Customer Dashboard" width="800"/>
+</p>
+
+<p align="center">
+  <img src="data visualization/Dashboard.png" alt="Sales Dashboard" width="800"/>
+</p>
+
 ---
 
 # 🎯 Problem Statement
